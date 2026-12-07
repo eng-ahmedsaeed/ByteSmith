@@ -6,6 +6,7 @@
 #include <queue>
 #include <fstream>
 #include <string>
+#include <vector>
 #include "States.h"
 #include "Common.h"
 using TokenLibrary::TokenType;
@@ -19,9 +20,11 @@ public:
     ifstream &infile;
     ofstream &outfile;
     STATE state;
+    bool verbose;
 
     // Constructor
-    Scanner(ifstream &infile, ofstream &outfile) : infile(infile), outfile(outfile) {
+    Scanner(ifstream &infile, ofstream &outfile, bool verbose = true)
+        : infile(infile), outfile(outfile), verbose(verbose) {
         Tokenize();
         TokenizeExport();
     }
@@ -30,6 +33,19 @@ public:
     Tokens getToken()
     {
         return tokens.back();
+    }
+
+    std::vector<Tokens> getTokensVector() const
+    {
+        std::vector<Tokens> result;
+        queue<Tokens> temp = tokens;
+        result.reserve(temp.size());
+        while (!temp.empty())
+        {
+            result.push_back(temp.front());
+            temp.pop();
+        }
+        return result;
     }
 
 private:
@@ -97,6 +113,10 @@ private:
 private:
     void TokenizeExport()
     {
+        if (!outfile.is_open())
+        {
+            return;
+        }
         queue<Tokens> temp = tokens;
         while (!temp.empty())
         {
@@ -142,8 +162,11 @@ private:
             if (state == STATE::DONE)
             {
                 const Tokens& token = tokens.back();
-                cout << "Scanner identified token: " << token.tokenValue
-                     << ", type: " << tokenTypeToString(token.tokenType) << '\n';
+                if (verbose)
+                {
+                    cout << "Scanner identified token: " << token.tokenValue
+                         << ", type: " << tokenTypeToString(token.tokenType) << '\n';
+                }
                 state = STATE::START;
                 continue;
             }
@@ -267,7 +290,7 @@ private:
                 else
                 {
                     infile.unget();
-                    state = STATE::DONE;
+                    state = STATE::START;
                 }
                 break;
             case STATE::DONE:
