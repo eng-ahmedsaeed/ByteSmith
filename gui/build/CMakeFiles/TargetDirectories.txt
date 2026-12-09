@@ -1,0 +1,5 @@
+D:/Fall 2026/Compilers/ByteSmith/gui/build/CMakeFiles/ByteSmithGUI.dir
+D:/Fall 2026/Compilers/ByteSmith/gui/build/CMakeFiles/edit_cache.dir
+D:/Fall 2026/Compilers/ByteSmith/gui/build/CMakeFiles/rebuild_cache.dir
+D:/Fall 2026/Compilers/ByteSmith/gui/build/CMakeFiles/ByteSmithGUI_autogen_timestamp_deps.dir
+D:/Fall 2026/Compilers/ByteSmith/gui/build/CMakeFiles/ByteSmithGUI_autogen.dir
