@@ -570,7 +570,7 @@ ByteSmithGUI_autogen/timestamp: \
 	C:/msys64/ucrt64/share/cmake/Modules/CMakeGenericSystem.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/CMakeInitializeConfigs.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/CMakeLanguageInformation.cmake \
-	C:/msys64/ucrt64/share/cmake/Modules/CMakeMinGWFindMake.cmake \
+	C:/msys64/ucrt64/share/cmake/Modules/CMakeNinjaFindMake.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/CMakeParseImplicitIncludeInfo.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/CMakeParseImplicitLinkInfo.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/CMakeParseLibraryArchitecture.cmake \
@@ -602,6 +602,7 @@ ByteSmithGUI_autogen/timestamp: \
 	C:/msys64/ucrt64/share/cmake/Modules/Compiler/Fujitsu-DetermineCompiler.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/Compiler/GHS-DetermineCompiler.cmake \
+	C:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-CXX-CXXImportStd.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-CXX.cmake \
 	C:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake \

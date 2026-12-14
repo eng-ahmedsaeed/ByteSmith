@@ -1,0 +1,10 @@
+# ninja log v7
+27	1687	8189331097346200	ByteSmithGUI_autogen/timestamp	f144d928b48a2a4c
+27	1687	8189331097346200	ByteSmithGUI_autogen/mocs_compilation.cpp	f144d928b48a2a4c
+27	1687	8189331097346200	D:/Fall 2026/Compilers/ByteSmith/gui/build/ByteSmithGUI_autogen/timestamp	f144d928b48a2a4c
+27	1687	8189331097346200	D:/Fall 2026/Compilers/ByteSmith/gui/build/ByteSmithGUI_autogen/mocs_compilation.cpp	f144d928b48a2a4c
+1693	3091	8189331097782779	CMakeFiles/ByteSmithGUI.dir/main.cpp.obj	6d5c5f12b41f841e
+1690	3131	8189331097748524	CMakeFiles/ByteSmithGUI.dir/ByteSmithGUI_autogen/mocs_compilation.cpp.obj	592e2dd66c07a156
+1699	3564	8189331097841280	CMakeFiles/ByteSmithGUI.dir/SyntaxTreeView.cpp.obj	a990efe56826a2d9
+1696	5344	8189331097808042	CMakeFiles/ByteSmithGUI.dir/MainWindow.cpp.obj	d92c8c6c0367e2f4
+5345	5557	8189331134295982	ByteSmithGUI.exe	84cda220d186d0e5
